@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Waqas+%F0%9F%91%8B;AI+%26+ML+Engineer;LLM+%2F+RAG+%2F+Agentic+AI+Builder;Computer+Vision+Specialist;Full-Stack+AI+Product+Developer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Waqas+Khaleeq;CEO+%40+Smart+Logics;AI+%26+ML+Engineer;LLM+%2F+RAG+%2F+Agentic+AI+Builder;Computer+Vision+Specialist" alt="Typing SVG" />
 
 <br/>
 
@@ -8,8 +8,11 @@
   <a href="https://linkedin.com/in/waqaskhaleeq/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="[https://upwork.com/freelancers/YOUR_PROFILE](https://www.upwork.com/freelancers/waqaskhaleeq)">
+  <a href="https://www.upwork.com/freelancers/waqaskhaleeq">
     <img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white"/>
+  </a>
+  <a href="https://thesmartlogics.com">
+    <img src="https://img.shields.io/badge/Smart%20Logics-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
   <a href="mailto:hello@thesmartlogics.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
@@ -25,29 +28,33 @@
 ## Who I Am
 
 ```python
-class AIEngineer:
+class WaqasKhaleeq:
 
-    name       = "Waqas"
-    title      = "AI-Focused Full-Stack Engineer"
+    title      = "CEO, Smart Logics"
+    role       = "AI-Focused Full-Stack Engineer"
     mission    = "Help businesses build AI products 10× faster & scale through AI technology"
+
+    leads      = [
+        "AI-driven software platforms for startups, SMEs & enterprises worldwide",
+        "End-to-end AI product development from architecture to live deployment",
+        "Engineering teams combining strong technical depth with business strategy",
+    ]
 
     expertise  = [
         "Machine Learning & Deep Learning",
         "Large Language Models & RAG Systems",
         "Computer Vision & Document AI",
         "Agentic AI & Multi-Agent Workflows",
-        "End-to-End AI Product Development",
+        "AI Product Strategy & Delivery",
     ]
 
     stack      = {
         "ml_frameworks" : ["PyTorch", "TensorFlow", "HuggingFace", "Scikit-learn"],
-        "llm_tooling"   : ["LangChain", "LangGraph", "OpenAI", "Claude", "FAISS", "Pinecone"],
+        "llm_tooling"   : ["LangChain", "LangGraph", "OpenAI", "Claude", "FAISS", "Pinecone", "Chroma"],
         "backend"       : ["Python", "FastAPI", "Supabase", "PostgreSQL", "Docker"],
         "frontend"      : ["Next.js", "React.js", "TypeScript"],
         "cloud"         : ["AWS", "Vercel"],
     }
-
-    currently  = "Building production-grade AI systems for startups & enterprises worldwide"
 ```
 
 ---
@@ -108,9 +115,11 @@ class AIEngineer:
 **LLM & RAG Tooling**
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white)
+![Chroma](https://img.shields.io/badge/Chroma-FF6B35?style=flat-square&logo=databricks&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
 **Backend & APIs**
@@ -137,26 +146,6 @@ class AIEngineer:
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=waqas-khaleeq&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" />
 <img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=waqas-khaleeq&theme=github-dark-blue&hide_border=true" />
 
-<br/><br/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=waqas-khaleeq&layout=compact&theme=github_dark&hide_border=true&langs_count=8&hide=jupyter%20notebook" />
-
-</div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=waqas-khaleeq&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7" />
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=waqas-khaleeq&theme=github-compact&hide_border=true&area=true&color=00d9ff&line=00d9ff&point=ffffff" />
 </div>
 
 ---
@@ -187,22 +176,22 @@ class AIEngineer:
 
 <div align="center">
 
-**Open to freelance contracts, consulting, and full-time roles.**
+**CEO at Smart Logics &nbsp;|&nbsp; Open to consulting, partnerships, and enterprise engagements.**
 
 *Looking to leverage AI to enhance your business operations? Let's talk.*
 
 <br/>
 
-<a href="[https://upwork.com/freelancers/YOUR_PROFILE](https://www.upwork.com/freelancers/waqaskhaleeq)">
-  <img src="https://img.shields.io/badge/Hire%20Me%20on%20Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white"/>
+<a href="https://www.upwork.com/freelancers/waqaskhaleeq">
+  <img src="https://img.shields.io/badge/Work%20With%20Me%20on%20Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white"/>
 </a>
 &nbsp;
 <a href="mailto:hello@thesmartlogics.com">
-  <img src="https://img.shields.io/badge/Send%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/hello%40thesmartlogics.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&pause=2000&color=6FDA44&center=true&vCenter=true&width=500&lines=Open+to+freelance+%7C+contracts+%7C+full-time+roles;Let's+turn+your+AI+idea+into+a+product." alt="Footer Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&pause=2000&color=6FDA44&center=true&vCenter=true&width=560&lines=Leading+AI+product+development+at+Smart+Logics;Let's+turn+your+AI+idea+into+a+product." alt="Footer Typing" />
 
 </div>
