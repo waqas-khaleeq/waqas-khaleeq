@@ -5,21 +5,18 @@
 <br/>
 
 <p>
-  <a href="https://linkedin.com/in/YOUR_PROFILE">
+  <a href="https://linkedin.com/in/waqaskhaleeq/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://upwork.com/freelancers/YOUR_PROFILE">
+  <a href="[https://upwork.com/freelancers/YOUR_PROFILE](https://www.upwork.com/freelancers/waqaskhaleeq)">
     <img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white"/>
   </a>
-  <a href="mailto:YOUR@EMAIL.com">
+  <a href="mailto:hello@thesmartlogics.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://YOUR_PORTFOLIO.com">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=00d9ff&style=flat-square&label=Profile+Views" />
+<img src="https://komarev.com/ghpvc/?username=waqas-khaleeq&color=00d9ff&style=flat-square&label=Profile+Views" />
 
 </div>
 
@@ -137,12 +134,12 @@ class AIEngineer:
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=waqas-khaleeq&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=waqas-khaleeq&theme=github-dark-blue&hide_border=true" />
 
 <br/><br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true&langs_count=8&hide=jupyter%20notebook" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=waqas-khaleeq&layout=compact&theme=github_dark&hide_border=true&langs_count=8&hide=jupyter%20notebook" />
 
 </div>
 
@@ -151,7 +148,7 @@ class AIEngineer:
 ## GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7" />
+  <img src="https://github-profile-trophy.vercel.app/?username=waqas-khaleeq&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7" />
 </div>
 
 ---
@@ -159,7 +156,7 @@ class AIEngineer:
 ## Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=github-compact&hide_border=true&area=true&color=00d9ff&line=00d9ff&point=ffffff" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=waqas-khaleeq&theme=github-compact&hide_border=true&area=true&color=00d9ff&line=00d9ff&point=ffffff" />
 </div>
 
 ---
@@ -196,11 +193,11 @@ class AIEngineer:
 
 <br/>
 
-<a href="https://upwork.com/freelancers/YOUR_PROFILE">
+<a href="[https://upwork.com/freelancers/YOUR_PROFILE](https://www.upwork.com/freelancers/waqaskhaleeq)">
   <img src="https://img.shields.io/badge/Hire%20Me%20on%20Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white"/>
 </a>
 &nbsp;
-<a href="mailto:YOUR@EMAIL.com">
+<a href="mailto:hello@thesmartlogics.com">
   <img src="https://img.shields.io/badge/Send%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
