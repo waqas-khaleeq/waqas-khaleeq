@@ -4,21 +4,6 @@
 
 <br/>
 
-<p>
-  <a href="https://linkedin.com/in/waqaskhaleeq/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://www.upwork.com/freelancers/waqaskhaleeq">
-    <img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white"/>
-  </a>
-  <a href="https://thesmartlogics.com">
-    <img src="https://img.shields.io/badge/Smart%20Logics-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="mailto:hello@thesmartlogics.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
 <img src="https://komarev.com/ghpvc/?username=waqas-khaleeq&color=00d9ff&style=flat-square&label=Profile+Views" />
 
 </div>
@@ -181,14 +166,6 @@ class WaqasKhaleeq:
 *Looking to leverage AI to enhance your business operations? Let's talk.*
 
 <br/>
-
-<a href="https://www.upwork.com/freelancers/waqaskhaleeq">
-  <img src="https://img.shields.io/badge/Work%20With%20Me%20on%20Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white"/>
-</a>
-&nbsp;
-<a href="mailto:hello@thesmartlogics.com">
-  <img src="https://img.shields.io/badge/hello%40thesmartlogics.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
 
 <br/><br/>
 
